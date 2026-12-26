@@ -1,0 +1,32 @@
+{
+  "schema": "thoth-bot-repo/1",
+  "persona_slug": "david-hume",
+  "slug": "david-hume",
+  "short_slug": "hume",
+  "bot_name": "David Hume",
+  "thoth_card": "Prince of Cups · Air of Water",
+  "slot": "48",
+  "librarian_rank": 17,
+  "repo": "drewarrowood/david-hume",
+  "generated_at": "2026-12-26T09:27:16Z",
+  "portrait": {
+    "path": "portrait/avatar.gif",
+    "format": "gif",
+    "animated": true,
+    "bytes": 546132,
+    "sha256": "ec34ca7dde2b18faf6e8e5ae8bea982ac434f5d43a3660de5b6589d7f29c9b1e",
+    "source_note": "portrait/SOURCE.txt"
+  },
+  "writings_index": "WRITINGS.md",
+  "library_index": "library/INDEX.json",
+  "source_intake_dir": "source-intake/",
+  "files": {
+    "README.md": "9edbce0c103a20e28396449e8bc3850566ca4f672f968c25ea41e6b161bbf4e5",
+    "WRITINGS.md": "b23a1054761ffa15728ba3e697aeb8e91d4a33c64ab3e36b1014a7aaa839ab27",
+    "library/INDEX.json": "dbadf804d700da8c79e59c57a8d32df9cefee1db0fcb6bc195831c7d77c13b56",
+    "portrait/SOURCE.txt": "6ec0b990ee6b5c9048ed4ffd02d7c251a4b8da1be5e6a6b5c19dc4ecd5a24bd3",
+    "portrait/avatar.gif": "ec34ca7dde2b18faf6e8e5ae8bea982ac434f5d43a3660de5b6589d7f29c9b1e",
+    "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-intake/README.md": "4f53232451e7b21cafc89f31672c97896e5d827d8e2efb35f854e9e89ce99a76"
+  }
+}

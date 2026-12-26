@@ -1,0 +1,7 @@
+Persona: David Hume
+Primary portrait: portrait/avatar.gif
+Format: Animated GIF (gif)
+Animated: true
+Bytes: 546132
+SHA-256: ec34ca7dde2b18faf6e8e5ae8bea982ac434f5d43a3660de5b6589d7f29c9b1e
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.
