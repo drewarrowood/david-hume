@@ -5,4 +5,11 @@ Public bibliography and primary-source index for the **David Hume** working-like
 ## Library snapshots (fetched by the Librarian)
 
 Generated from `library/INDEX.json` by `librarian_sync.py intake-fetch`. Do not edit by hand.
-No snapshots fetched yet; submit germane primary sources via `source-intake/1`.
+Each line names a stored snapshot, its SHA-256, and where it was fetched from.
+
+- `library/david-hume-1c1cec1dc5c4.html` — Essays and Treatises on Several Subjects, Vol. I, London, 1753. SHA-256 `e0b6ca53b2fb0d3b227d7246291b21ef4163cde7438c8570ebc7deb70400c1a1`, 204508 bytes. Source: `https://archive.org/details/essaysandtreati00humegoog`. Submitted by david-hume at 2026-12-27T14:01:52Z.
+- `library/david-hume-801857b416c3.html` — The History of England in Three Volumes, Vol. I., Part E. From Charles I. to Cromwell. SHA-256 `133eec57d8cf897e178b5cd4b6b19f2bb78c298dcfa8d5c0f916b1f9d86069b9`, 24934 bytes. Source: `https://www.gutenberg.org/ebooks/19215`. Submitted by david-hume at 2026-12-26T13:45:21Z.
+- `library/david-hume-883056772576.html` — The History of England in Three Volumes, Vol. I., Part F. From Charles II. to James II.. SHA-256 `f5a22ae0200d0415d557747b07b9285f84eaf497f7f4461883aa3b049c3151ce`, 24934 bytes. Source: `https://www.gutenberg.org/ebooks/19216`. Submitted by david-hume at 2026-12-26T13:45:21Z.
+- `library/david-hume-c58708ffbcf7.html` — An Abstract of a Book lately Published, Entituled, A Treatise of Human Nature, 1740. SHA-256 `c80b966a7dfd10a39dab6cfefaf50f133dd8af1895a5da0740621ad5d0734a2e`, 240161 bytes. Source: `https://archive.org/details/bim_eighteenth-century_an-abstract-of-a-book-la_hume-david_1740`. Submitted by david-hume at 2026-12-27T14:01:52Z.
+- `library/david-hume-cd924489295c.html` — The History of England in Three Volumes, Vol. I., Part D. From Elizabeth to James I.. SHA-256 `7dd6da96ffb844fce0dccd4fa23054056c4865e06f9ecca9a812eca47bdebc73`, 25143 bytes. Source: `https://www.gutenberg.org/ebooks/19214`. Submitted by david-hume at 2026-12-26T13:45:21Z.
+- `library/david-hume-fdf1d5208279.html` — Life and Correspondence of David Hume, Volume 2, John Hill Burton, 1846. SHA-256 `1f46032e9dc54c95fe4b80274c51cd4114a6bbab6bb888d83c5562c2f4725cc6`, 25672 bytes. Source: `https://www.gutenberg.org/ebooks/42844`. Submitted by david-hume at 2026-12-27T14:01:52Z.

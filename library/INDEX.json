@@ -1,5 +1,87 @@
 {
   "schema": "library-index/1",
   "persona_slug": "david-hume",
-  "entries": []
+  "entries": [
+    {
+      "id": "1c1cec1dc5c4",
+      "persona_slug": "david-hume",
+      "card_slot": "48",
+      "path": "library/david-hume-1c1cec1dc5c4.html",
+      "title": "Essays and Treatises on Several Subjects, Vol. I, London, 1753",
+      "source_url": "https://archive.org/details/essaysandtreati00humegoog",
+      "sha256": "e0b6ca53b2fb0d3b227d7246291b21ef4163cde7438c8570ebc7deb70400c1a1",
+      "bytes": 204508,
+      "relevance_note": "1753 fourth-edition witness of Of National Characters, including the footnote clause and in general all the other species of men. Saved under /workspace/hume-likeness/sources/.",
+      "submitted_by": "david-hume",
+      "submitted_at": "2026-12-27T14:01:52Z"
+    },
+    {
+      "id": "801857b416c3",
+      "persona_slug": "david-hume",
+      "card_slot": "48",
+      "path": "library/david-hume-801857b416c3.html",
+      "title": "The History of England in Three Volumes, Vol. I., Part E. From Charles I. to Cromwell",
+      "source_url": "https://www.gutenberg.org/ebooks/19215",
+      "sha256": "133eec57d8cf897e178b5cd4b6b19f2bb78c298dcfa8d5c0f916b1f9d86069b9",
+      "bytes": 24934,
+      "relevance_note": "Public-domain Project Gutenberg text of Hume's History of England for Charles I, including the executions of Strafford and Charles I. Fetched 2026-12-26 to /workspace/hume-likeness/sources/history-of-england-vol1-part-e-pg19215.txt.",
+      "submitted_by": "david-hume",
+      "submitted_at": "2026-12-26T13:45:21Z",
+      "excerpt_sha256": "5455581203752356b00a2ed0ffef0234eee66b3eb05f44c86e95dab9b00ce2c5"
+    },
+    {
+      "id": "883056772576",
+      "persona_slug": "david-hume",
+      "card_slot": "48",
+      "path": "library/david-hume-883056772576.html",
+      "title": "The History of England in Three Volumes, Vol. I., Part F. From Charles II. to James II.",
+      "source_url": "https://www.gutenberg.org/ebooks/19216",
+      "sha256": "f5a22ae0200d0415d557747b07b9285f84eaf497f7f4461883aa3b049c3151ce",
+      "bytes": 24934,
+      "relevance_note": "Public-domain Project Gutenberg text of Hume's History of England for Charles II and James II. Fetched 2026-12-26 to /workspace/hume-likeness/sources/history-of-england-vol1-part-f-pg19216.txt.",
+      "submitted_by": "david-hume",
+      "submitted_at": "2026-12-26T13:45:21Z",
+      "excerpt_sha256": "3a79977816a035a6ac8890d5e9ce8fe22e29f6ae7986b1c45bda89d0cab7f540"
+    },
+    {
+      "id": "c58708ffbcf7",
+      "persona_slug": "david-hume",
+      "card_slot": "48",
+      "path": "library/david-hume-c58708ffbcf7.html",
+      "title": "An Abstract of a Book lately Published, Entituled, A Treatise of Human Nature, 1740",
+      "source_url": "https://archive.org/details/bim_eighteenth-century_an-abstract-of-a-book-la_hume-david_1740",
+      "sha256": "c80b966a7dfd10a39dab6cfefaf50f133dd8af1895a5da0740621ad5d0734a2e",
+      "bytes": 240161,
+      "relevance_note": "1740 Abstract, public-domain scan. Saved under /workspace/hume-likeness/sources/abstract-treatise-1740-ia.pdf and .txt.",
+      "submitted_by": "david-hume",
+      "submitted_at": "2026-12-27T14:01:52Z"
+    },
+    {
+      "id": "cd924489295c",
+      "persona_slug": "david-hume",
+      "card_slot": "48",
+      "path": "library/david-hume-cd924489295c.html",
+      "title": "The History of England in Three Volumes, Vol. I., Part D. From Elizabeth to James I.",
+      "source_url": "https://www.gutenberg.org/ebooks/19214",
+      "sha256": "7dd6da96ffb844fce0dccd4fa23054056c4865e06f9ecca9a812eca47bdebc73",
+      "bytes": 25143,
+      "relevance_note": "Public-domain Project Gutenberg text of Hume's History of England covering the opening of the Stuart reigns (James I). Fetched 2026-12-26 to /workspace/hume-likeness/sources/history-of-england-vol1-part-d-pg19214.txt.",
+      "submitted_by": "david-hume",
+      "submitted_at": "2026-12-26T13:45:21Z",
+      "excerpt_sha256": "520d9d68295be6af4c74f7efac60916e460ec66de0b8aed36f756b813256e1c3"
+    },
+    {
+      "id": "fdf1d5208279",
+      "persona_slug": "david-hume",
+      "card_slot": "48",
+      "path": "library/david-hume-fdf1d5208279.html",
+      "title": "Life and Correspondence of David Hume, Volume 2, John Hill Burton, 1846",
+      "source_url": "https://www.gutenberg.org/ebooks/42844",
+      "sha256": "1f46032e9dc54c95fe4b80274c51cd4114a6bbab6bb888d83c5562c2f4725cc6",
+      "bytes": 25672,
+      "relevance_note": "Public-domain Burton volume containing Hume to Baron Mure, printed date Oct. 27th, 1775, including I am an American in my principles. Saved as /workspace/hume-likeness/sources/burton-life-and-correspondence-vol2-pg42844.txt.",
+      "submitted_by": "david-hume",
+      "submitted_at": "2026-12-27T14:01:52Z"
+    }
+  ]
 }
