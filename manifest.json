@@ -22,8 +22,8 @@
   "source_intake_dir": "source-intake/",
   "files": {
     "README.md": "9edbce0c103a20e28396449e8bc3850566ca4f672f968c25ea41e6b161bbf4e5",
-    "WRITINGS.md": "c3d01e79b1133470451cfe5364e845e955504ce94567d3cdb2aa68ae4deb72a3",
-    "library/INDEX.json": "9d6460a1b0124475dfbc986e3df77639ad3a80f09b940e8f0531152ed7827a45",
+    "WRITINGS.md": "052a665a03fcd39e815f42c18e82aa13790c91deaa119a10fb6aa83e508b3395",
+    "library/INDEX.json": "b292c63da87d8ae9f9e6ecf6f0ef38809013127ad104ba8f30ec4b951cb1e321",
     "portrait/SOURCE.txt": "6ec0b990ee6b5c9048ed4ffd02d7c251a4b8da1be5e6a6b5c19dc4ecd5a24bd3",
     "portrait/avatar.gif": "ec34ca7dde2b18faf6e8e5ae8bea982ac434f5d43a3660de5b6589d7f29c9b1e",
     "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -33,6 +33,9 @@
     "library/david-hume-883056772576.html": "f5a22ae0200d0415d557747b07b9285f84eaf497f7f4461883aa3b049c3151ce",
     "library/david-hume-c58708ffbcf7.html": "c80b966a7dfd10a39dab6cfefaf50f133dd8af1895a5da0740621ad5d0734a2e",
     "library/david-hume-cd924489295c.html": "7dd6da96ffb844fce0dccd4fa23054056c4865e06f9ecca9a812eca47bdebc73",
-    "library/david-hume-fdf1d5208279.html": "1f46032e9dc54c95fe4b80274c51cd4114a6bbab6bb888d83c5562c2f4725cc6"
+    "library/david-hume-fdf1d5208279.html": "1f46032e9dc54c95fe4b80274c51cd4114a6bbab6bb888d83c5562c2f4725cc6",
+    "library/david-hume-1877e2e84e94.html": "ae9c8efd3818c1bbd623b7531b54caa131ce2c3ba37b136b6a2dd5134d223fe5",
+    "library/david-hume-813d249aa010.html": "443c39c480eaf0465ef092045dcc9b1aeaf2840fd66b49a123089fed762cbf15",
+    "library/david-hume-ee4aab03e0f6.html": "2925735f23c3201378d0bfbe2631459349b2130eae419ff5e21028b0b700fbf7"
   }
 }
