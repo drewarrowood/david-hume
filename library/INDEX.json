@@ -97,6 +97,19 @@
       "excerpt_sha256": "520d9d68295be6af4c74f7efac60916e460ec66de0b8aed36f756b813256e1c3"
     },
     {
+      "id": "ee4aab03e0f6",
+      "persona_slug": "david-hume",
+      "card_slot": "48",
+      "path": "library/david-hume-ee4aab03e0f6.html",
+      "title": "Four Dissertations: III. Of Tragedy (1757)",
+      "source_url": "https://en.wikisource.org/wiki/Four_Dissertations/Of_Tragedy",
+      "sha256": "2925735f23c3201378d0bfbe2631459349b2130eae419ff5e21028b0b700fbf7",
+      "bytes": 102034,
+      "relevance_note": "Wikisource transcription of Hume's Of Tragedy from the 1757 Four Dissertations. Public-domain primary text saved to the Hume likeness shelf.",
+      "submitted_by": "david-hume",
+      "submitted_at": "2026-12-28T13:45:03Z"
+    },
+    {
       "id": "fdf1d5208279",
       "persona_slug": "david-hume",
       "card_slot": "48",
