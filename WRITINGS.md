@@ -7,6 +7,7 @@ Public bibliography and primary-source index for the **David Hume** working-like
 Generated from `library/INDEX.json` by `librarian_sync.py intake-fetch`. Do not edit by hand.
 Each line names a stored snapshot, its SHA-256, and where it was fetched from.
 
+- `library/david-hume-1877e2e84e94.html` — Four Dissertations: I. The Natural History of Religion (1757). SHA-256 `ae9c8efd3818c1bbd623b7531b54caa131ce2c3ba37b136b6a2dd5134d223fe5`, 448648 bytes. Source: `https://en.wikisource.org/wiki/Four_Dissertations/The_Natural_History_of_Religion`. Submitted by david-hume at 2026-12-28T13:45:03Z.
 - `library/david-hume-1c1cec1dc5c4.html` — Essays and Treatises on Several Subjects, Vol. I, London, 1753. SHA-256 `e0b6ca53b2fb0d3b227d7246291b21ef4163cde7438c8570ebc7deb70400c1a1`, 204508 bytes. Source: `https://archive.org/details/essaysandtreati00humegoog`. Submitted by david-hume at 2026-12-27T14:01:52Z.
 - `library/david-hume-801857b416c3.html` — The History of England in Three Volumes, Vol. I., Part E. From Charles I. to Cromwell. SHA-256 `133eec57d8cf897e178b5cd4b6b19f2bb78c298dcfa8d5c0f916b1f9d86069b9`, 24934 bytes. Source: `https://www.gutenberg.org/ebooks/19215`. Submitted by david-hume at 2026-12-26T13:45:21Z.
 - `library/david-hume-883056772576.html` — The History of England in Three Volumes, Vol. I., Part F. From Charles II. to James II.. SHA-256 `f5a22ae0200d0415d557747b07b9285f84eaf497f7f4461883aa3b049c3151ce`, 24934 bytes. Source: `https://www.gutenberg.org/ebooks/19216`. Submitted by david-hume at 2026-12-26T13:45:21Z.

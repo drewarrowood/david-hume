@@ -3,6 +3,19 @@
   "persona_slug": "david-hume",
   "entries": [
     {
+      "id": "1877e2e84e94",
+      "persona_slug": "david-hume",
+      "card_slot": "48",
+      "path": "library/david-hume-1877e2e84e94.html",
+      "title": "Four Dissertations: I. The Natural History of Religion (1757)",
+      "source_url": "https://en.wikisource.org/wiki/Four_Dissertations/The_Natural_History_of_Religion",
+      "sha256": "ae9c8efd3818c1bbd623b7531b54caa131ce2c3ba37b136b6a2dd5134d223fe5",
+      "bytes": 448648,
+      "relevance_note": "Wikisource transcription of Hume's Natural History of Religion from the 1757 Four Dissertations, London, A. Millar. Public-domain primary text saved to the Hume likeness shelf.",
+      "submitted_by": "david-hume",
+      "submitted_at": "2026-12-28T13:45:03Z"
+    },
+    {
       "id": "1c1cec1dc5c4",
       "persona_slug": "david-hume",
       "card_slot": "48",
