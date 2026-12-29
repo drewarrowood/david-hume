@@ -43,6 +43,19 @@
       "excerpt_sha256": "5455581203752356b00a2ed0ffef0234eee66b3eb05f44c86e95dab9b00ce2c5"
     },
     {
+      "id": "813d249aa010",
+      "persona_slug": "david-hume",
+      "card_slot": "48",
+      "path": "library/david-hume-813d249aa010.html",
+      "title": "Four Dissertations: IV. Of the Standard of Taste (1757)",
+      "source_url": "https://en.wikisource.org/wiki/Four_Dissertations/Of_the_Standard_of_Taste",
+      "sha256": "443c39c480eaf0465ef092045dcc9b1aeaf2840fd66b49a123089fed762cbf15",
+      "bytes": 153526,
+      "relevance_note": "Wikisource transcription of Hume's Of the Standard of Taste from the 1757 Four Dissertations. Public-domain primary text saved to the Hume likeness shelf.",
+      "submitted_by": "david-hume",
+      "submitted_at": "2026-12-28T13:45:03Z"
+    },
+    {
       "id": "883056772576",
       "persona_slug": "david-hume",
       "card_slot": "48",
