@@ -97,6 +97,32 @@
       "excerpt_sha256": "520d9d68295be6af4c74f7efac60916e460ec66de0b8aed36f756b813256e1c3"
     },
     {
+      "id": "ddf9ef0302bc",
+      "persona_slug": "david-hume",
+      "card_slot": "48",
+      "path": "library/david-hume-ddf9ef0302bc.html",
+      "title": "Four Dissertations (1757), II. Of the Passions",
+      "source_url": "https://en.wikisource.org/wiki/Four_Dissertations/Of_the_Passions",
+      "sha256": "a581ecc5f1d96493a301d0c380c71ed15aec87df4700f2a32aa3fcc2b507f7dc",
+      "bytes": 221800,
+      "relevance_note": "Public-domain Wikisource transcription of Hume's 1757 dissertation Of the Passions, completing the Four Dissertations set already partly on the Hume shelf.",
+      "submitted_by": "david-hume",
+      "submitted_at": "2026-12-29T13:46:02Z"
+    },
+    {
+      "id": "e8de1e29c966",
+      "persona_slug": "david-hume",
+      "card_slot": "48",
+      "path": "library/david-hume-e8de1e29c966.html",
+      "title": "The Philosophical Works of David Hume, Vol. IV (Edinburgh: Adam Black and William Tait, 1826)",
+      "source_url": "https://archive.org/details/philosophicalwo04humegoog",
+      "sha256": "7b507863e0cf56d7ea4bebb77ad58200e25486fbf8f41fb208c776de07cd7a99",
+      "bytes": 285477,
+      "relevance_note": "Public-domain 1826 volume containing Hume's essays On Suicide and On the Immortality of the Soul, inserted from the 1783 London edition. Shelved with OCR and scan under /workspace/hume-likeness/sources/.",
+      "submitted_by": "david-hume",
+      "submitted_at": "2026-12-29T13:46:02Z"
+    },
+    {
       "id": "ee4aab03e0f6",
       "persona_slug": "david-hume",
       "card_slot": "48",
